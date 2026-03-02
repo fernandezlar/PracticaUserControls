@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\calendar.png" />
+    <None Remove="Assets\chart.png" />
+    <None Remove="Assets\check.png" />
+    <None Remove="Assets\folder.png" />
+    <None Remove="Assets\home.png" />
+    <None Remove="Assets\settings.png" />
+    <None Remove="Assets\user.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\calendar.png" />
+    <Resource Include="Assets\chart.png" />
+    <Resource Include="Assets\check.png" />
+    <Resource Include="Assets\folder.png" />
+    <Resource Include="Assets\home.png" />
+    <Resource Include="Assets\settings.png" />
+    <Resource Include="Assets\user.png" />
+  </ItemGroup>
+
+</Project>
